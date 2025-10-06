@@ -1,0 +1,1095 @@
+
+The following have been reloaded with a version change:
+  1) GCCcore/11.2.0 => GCCcore/13.3.0
+  2) XZ/5.2.5-GCCcore-11.2.0 => XZ/5.4.5-GCCcore-13.3.0
+  3) bzip2/1.0.8-GCCcore-11.2.0 => bzip2/1.0.8-GCCcore-13.3.0
+  4) ncurses/6.2-GCCcore-11.2.0 => ncurses/6.5-GCCcore-13.3.0
+  5) zlib/1.2.11-GCCcore-11.2.0 => zlib/1.3.1-GCCcore-13.3.0
+
+[DEBUG] CONDA_PREFIX=/home/sgl57/.conda/envs/tinyvla
+[DEBUG] which python: /home/sgl57/.conda/envs/tinyvla/bin/python
+PFSDIR: /scratch/pioneer/jobs/job.2884883.pioneer, SLURM_JOB_ID: 2884883
+[INFO] Staging to /scratch/pioneer/jobs/job.2884883.pioneer/2884883
+/home/sgl57/.conda/envs/tinyvla/lib/python3.10/site-packages/bitsandbytes/cextension.py:34: UserWarning: The installed version of bitsandbytes was compiled without GPU support. 8-bit optimizers, 8-bit multiplication, and GPU quantization are unavailable.
+  warn("The installed version of bitsandbytes was compiled without GPU support. "
+/home/sgl57/.conda/envs/tinyvla/lib/python3.10/site-packages/bitsandbytes/libbitsandbytes_cpu.so: undefined symbol: cadam32bit_grad_fp32
+[2025-10-06 01:45:23,391] [INFO] [real_accelerator.py:110:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+/home/sgl57/.conda/envs/tinyvla/lib/python3.10/site-packages/torch/cuda/__init__.py:546: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Using the `WANDB_DISABLED` environment variable is deprecated and will be removed in v5. Use the --report_to flag to control the integrations used for logging result (for instance --report_to none).
+The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+Some weights of the model checkpoint at ./Llava-Pythia-1.3B were not used when initializing LlavaPythiaForCausalLM: ['embed_out.weight']
+- This IS expected if you are initializing LlavaPythiaForCausalLM from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing LlavaPythiaForCausalLM from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of LlavaPythiaForCausalLM were not initialized from the model checkpoint at ./Llava-Pythia-1.3B and are newly initialized: ['embed_out.combine.bias', 'embed_out.combine.weight', 'embed_out.diffusion_step_encoder.1.bias', 'embed_out.diffusion_step_encoder.1.weight', 'embed_out.diffusion_step_encoder.3.bias', 'embed_out.diffusion_step_encoder.3.weight', 'embed_out.down_modules.0.0.blocks.0.block.0.bias', 'embed_out.down_modules.0.0.blocks.0.block.0.weight', 'embed_out.down_modules.0.0.blocks.0.block.1.bias', 'embed_out.down_modules.0.0.blocks.0.block.1.weight', 'embed_out.down_modules.0.0.blocks.1.block.0.bias', 'embed_out.down_modules.0.0.blocks.1.block.0.weight', 'embed_out.down_modules.0.0.blocks.1.block.1.bias', 'embed_out.down_modules.0.0.blocks.1.block.1.weight', 'embed_out.down_modules.0.0.cond_encoder.1.bias', 'embed_out.down_modules.0.0.cond_encoder.1.weight', 'embed_out.down_modules.0.0.residual_conv.bias', 'embed_out.down_modules.0.0.residual_conv.weight', 'embed_out.down_modules.0.1.blocks.0.block.0.bias', 'embed_out.down_modules.0.1.blocks.0.block.0.weight', 'embed_out.down_modules.0.1.blocks.0.block.1.bias', 'embed_out.down_modules.0.1.blocks.0.block.1.weight', 'embed_out.down_modules.0.1.blocks.1.block.0.bias', 'embed_out.down_modules.0.1.blocks.1.block.0.weight', 'embed_out.down_modules.0.1.blocks.1.block.1.bias', 'embed_out.down_modules.0.1.blocks.1.block.1.weight', 'embed_out.down_modules.0.1.cond_encoder.1.bias', 'embed_out.down_modules.0.1.cond_encoder.1.weight', 'embed_out.down_modules.0.2.conv.bias', 'embed_out.down_modules.0.2.conv.weight', 'embed_out.down_modules.1.0.blocks.0.block.0.bias', 'embed_out.down_modules.1.0.blocks.0.block.0.weight', 'embed_out.down_modules.1.0.blocks.0.block.1.bias', 'embed_out.down_modules.1.0.blocks.0.block.1.weight', 'embed_out.down_modules.1.0.blocks.1.block.0.bias', 'embed_out.down_modules.1.0.blocks.1.block.0.weight', 'embed_out.down_modules.1.0.blocks.1.block.1.bias', 'embed_out.down_modules.1.0.blocks.1.block.1.weight', 'embed_out.down_modules.1.0.cond_encoder.1.bias', 'embed_out.down_modules.1.0.cond_encoder.1.weight', 'embed_out.down_modules.1.0.residual_conv.bias', 'embed_out.down_modules.1.0.residual_conv.weight', 'embed_out.down_modules.1.1.blocks.0.block.0.bias', 'embed_out.down_modules.1.1.blocks.0.block.0.weight', 'embed_out.down_modules.1.1.blocks.0.block.1.bias', 'embed_out.down_modules.1.1.blocks.0.block.1.weight', 'embed_out.down_modules.1.1.blocks.1.block.0.bias', 'embed_out.down_modules.1.1.blocks.1.block.0.weight', 'embed_out.down_modules.1.1.blocks.1.block.1.bias', 'embed_out.down_modules.1.1.blocks.1.block.1.weight', 'embed_out.down_modules.1.1.cond_encoder.1.bias', 'embed_out.down_modules.1.1.cond_encoder.1.weight', 'embed_out.down_modules.1.2.conv.bias', 'embed_out.down_modules.1.2.conv.weight', 'embed_out.down_modules.2.0.blocks.0.block.0.bias', 'embed_out.down_modules.2.0.blocks.0.block.0.weight', 'embed_out.down_modules.2.0.blocks.0.block.1.bias', 'embed_out.down_modules.2.0.blocks.0.block.1.weight', 'embed_out.down_modules.2.0.blocks.1.block.0.bias', 'embed_out.down_modules.2.0.blocks.1.block.0.weight', 'embed_out.down_modules.2.0.blocks.1.block.1.bias', 'embed_out.down_modules.2.0.blocks.1.block.1.weight', 'embed_out.down_modules.2.0.cond_encoder.1.bias', 'embed_out.down_modules.2.0.cond_encoder.1.weight', 'embed_out.down_modules.2.0.residual_conv.bias', 'embed_out.down_modules.2.0.residual_conv.weight', 'embed_out.down_modules.2.1.blocks.0.block.0.bias', 'embed_out.down_modules.2.1.blocks.0.block.0.weight', 'embed_out.down_modules.2.1.blocks.0.block.1.bias', 'embed_out.down_modules.2.1.blocks.0.block.1.weight', 'embed_out.down_modules.2.1.blocks.1.block.0.bias', 'embed_out.down_modules.2.1.blocks.1.block.0.weight', 'embed_out.down_modules.2.1.blocks.1.block.1.bias', 'embed_out.down_modules.2.1.blocks.1.block.1.weight', 'embed_out.down_modules.2.1.cond_encoder.1.bias', 'embed_out.down_modules.2.1.cond_encoder.1.weight', 'embed_out.final_conv.0.block.0.bias', 'embed_out.final_conv.0.block.0.weight', 'embed_out.final_conv.0.block.1.bias', 'embed_out.final_conv.0.block.1.weight', 'embed_out.final_conv.1.bias', 'embed_out.final_conv.1.weight', 'embed_out.mid_modules.0.blocks.0.block.0.bias', 'embed_out.mid_modules.0.blocks.0.block.0.weight', 'embed_out.mid_modules.0.blocks.0.block.1.bias', 'embed_out.mid_modules.0.blocks.0.block.1.weight', 'embed_out.mid_modules.0.blocks.1.block.0.bias', 'embed_out.mid_modules.0.blocks.1.block.0.weight', 'embed_out.mid_modules.0.blocks.1.block.1.bias', 'embed_out.mid_modules.0.blocks.1.block.1.weight', 'embed_out.mid_modules.0.cond_encoder.1.bias', 'embed_out.mid_modules.0.cond_encoder.1.weight', 'embed_out.mid_modules.1.blocks.0.block.0.bias', 'embed_out.mid_modules.1.blocks.0.block.0.weight', 'embed_out.mid_modules.1.blocks.0.block.1.bias', 'embed_out.mid_modules.1.blocks.0.block.1.weight', 'embed_out.mid_modules.1.blocks.1.block.0.bias', 'embed_out.mid_modules.1.blocks.1.block.0.weight', 'embed_out.mid_modules.1.blocks.1.block.1.bias', 'embed_out.mid_modules.1.blocks.1.block.1.weight', 'embed_out.mid_modules.1.cond_encoder.1.bias', 'embed_out.mid_modules.1.cond_encoder.1.weight', 'embed_out.norm_after_pool.bias', 'embed_out.norm_after_pool.weight', 'embed_out.up_modules.0.0.blocks.0.block.0.bias', 'embed_out.up_modules.0.0.blocks.0.block.0.weight', 'embed_out.up_modules.0.0.blocks.0.block.1.bias', 'embed_out.up_modules.0.0.blocks.0.block.1.weight', 'embed_out.up_modules.0.0.blocks.1.block.0.bias', 'embed_out.up_modules.0.0.blocks.1.block.0.weight', 'embed_out.up_modules.0.0.blocks.1.block.1.bias', 'embed_out.up_modules.0.0.blocks.1.block.1.weight', 'embed_out.up_modules.0.0.cond_encoder.1.bias', 'embed_out.up_modules.0.0.cond_encoder.1.weight', 'embed_out.up_modules.0.0.residual_conv.bias', 'embed_out.up_modules.0.0.residual_conv.weight', 'embed_out.up_modules.0.1.blocks.0.block.0.bias', 'embed_out.up_modules.0.1.blocks.0.block.0.weight', 'embed_out.up_modules.0.1.blocks.0.block.1.bias', 'embed_out.up_modules.0.1.blocks.0.block.1.weight', 'embed_out.up_modules.0.1.blocks.1.block.0.bias', 'embed_out.up_modules.0.1.blocks.1.block.0.weight', 'embed_out.up_modules.0.1.blocks.1.block.1.bias', 'embed_out.up_modules.0.1.blocks.1.block.1.weight', 'embed_out.up_modules.0.1.cond_encoder.1.bias', 'embed_out.up_modules.0.1.cond_encoder.1.weight', 'embed_out.up_modules.0.2.conv.bias', 'embed_out.up_modules.0.2.conv.weight', 'embed_out.up_modules.1.0.blocks.0.block.0.bias', 'embed_out.up_modules.1.0.blocks.0.block.0.weight', 'embed_out.up_modules.1.0.blocks.0.block.1.bias', 'embed_out.up_modules.1.0.blocks.0.block.1.weight', 'embed_out.up_modules.1.0.blocks.1.block.0.bias', 'embed_out.up_modules.1.0.blocks.1.block.0.weight', 'embed_out.up_modules.1.0.blocks.1.block.1.bias', 'embed_out.up_modules.1.0.blocks.1.block.1.weight', 'embed_out.up_modules.1.0.cond_encoder.1.bias', 'embed_out.up_modules.1.0.cond_encoder.1.weight', 'embed_out.up_modules.1.0.residual_conv.bias', 'embed_out.up_modules.1.0.residual_conv.weight', 'embed_out.up_modules.1.1.blocks.0.block.0.bias', 'embed_out.up_modules.1.1.blocks.0.block.0.weight', 'embed_out.up_modules.1.1.blocks.0.block.1.bias', 'embed_out.up_modules.1.1.blocks.0.block.1.weight', 'embed_out.up_modules.1.1.blocks.1.block.0.bias', 'embed_out.up_modules.1.1.blocks.1.block.0.weight', 'embed_out.up_modules.1.1.blocks.1.block.1.bias', 'embed_out.up_modules.1.1.blocks.1.block.1.weight', 'embed_out.up_modules.1.1.cond_encoder.1.bias', 'embed_out.up_modules.1.1.cond_encoder.1.weight', 'embed_out.up_modules.1.2.conv.bias', 'embed_out.up_modules.1.2.conv.weight', 'lm_head.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+number of parameters: 9.879783e+07
+########################################
+########################################
+Adding LoRA adapters...
+PeftModelForCausalLM(
+  (base_model): LoraModel(
+    (model): LlavaPythiaForCausalLM(
+      (gpt_neox): LLavaPythiaModel(
+        (embed_in): Embedding(50304, 2048)
+        (emb_dropout): Dropout(p=0.0, inplace=False)
+        (layers): ModuleList(
+          (0-15): 16 x GPTNeoXLayer(
+            (input_layernorm): LayerNorm((2048,), eps=1e-05, elementwise_affine=True)
+            (post_attention_layernorm): LayerNorm((2048,), eps=1e-05, elementwise_affine=True)
+            (post_attention_dropout): Dropout(p=0.0, inplace=False)
+            (post_mlp_dropout): Dropout(p=0.0, inplace=False)
+            (attention): GPTNeoXAttention(
+              (rotary_emb): GPTNeoXRotaryEmbedding()
+              (query_key_value): Linear(
+                in_features=2048, out_features=6144, bias=True
+                (lora_dropout): ModuleDict(
+                  (default): Dropout(p=0.05, inplace=False)
+                )
+                (lora_A): ModuleDict(
+                  (default): Linear(in_features=2048, out_features=64, bias=False)
+                )
+                (lora_B): ModuleDict(
+                  (default): Linear(in_features=64, out_features=6144, bias=False)
+                )
+                (lora_embedding_A): ParameterDict()
+                (lora_embedding_B): ParameterDict()
+              )
+              (dense): Linear(
+                in_features=2048, out_features=2048, bias=True
+                (lora_dropout): ModuleDict(
+                  (default): Dropout(p=0.05, inplace=False)
+                )
+                (lora_A): ModuleDict(
+                  (default): Linear(in_features=2048, out_features=64, bias=False)
+                )
+                (lora_B): ModuleDict(
+                  (default): Linear(in_features=64, out_features=2048, bias=False)
+                )
+                (lora_embedding_A): ParameterDict()
+                (lora_embedding_B): ParameterDict()
+              )
+              (attention_dropout): Dropout(p=0.0, inplace=False)
+            )
+            (mlp): GPTNeoXMLP(
+              (dense_h_to_4h): Linear(
+                in_features=2048, out_features=8192, bias=True
+                (lora_dropout): ModuleDict(
+                  (default): Dropout(p=0.05, inplace=False)
+                )
+                (lora_A): ModuleDict(
+                  (default): Linear(in_features=2048, out_features=64, bias=False)
+                )
+                (lora_B): ModuleDict(
+                  (default): Linear(in_features=64, out_features=8192, bias=False)
+                )
+                (lora_embedding_A): ParameterDict()
+                (lora_embedding_B): ParameterDict()
+              )
+              (dense_4h_to_h): Linear(
+                in_features=8192, out_features=2048, bias=True
+                (lora_dropout): ModuleDict(
+                  (default): Dropout(p=0.05, inplace=False)
+                )
+                (lora_A): ModuleDict(
+                  (default): Linear(in_features=8192, out_features=64, bias=False)
+                )
+                (lora_B): ModuleDict(
+                  (default): Linear(in_features=64, out_features=2048, bias=False)
+                )
+                (lora_embedding_A): ParameterDict()
+                (lora_embedding_B): ParameterDict()
+              )
+              (act): GELUActivation()
+            )
+          )
+        )
+        (final_layer_norm): LayerNorm((2048,), eps=1e-05, elementwise_affine=True)
+        (vision_tower): CLIPVisionTower(
+          (vision_model): CLIPVisionTransformer(
+            (embeddings): CLIPVisionEmbeddings(
+              (patch_embedding): Conv2d(3, 1024, kernel_size=(14, 14), stride=(14, 14), bias=False)
+              (position_embedding): Embedding(577, 1024)
+            )
+            (pre_layrnorm): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (encoder): CLIPEncoder(
+              (layers): ModuleList(
+                (0-23): 24 x CLIPEncoderLayer(
+                  (self_attn): CLIPAttention(
+                    (k_proj): Linear(
+                      in_features=1024, out_features=1024, bias=True
+                      (lora_dropout): ModuleDict(
+                        (default): Dropout(p=0.05, inplace=False)
+                      )
+                      (lora_A): ModuleDict(
+                        (default): Linear(in_features=1024, out_features=64, bias=False)
+                      )
+                      (lora_B): ModuleDict(
+                        (default): Linear(in_features=64, out_features=1024, bias=False)
+                      )
+                      (lora_embedding_A): ParameterDict()
+                      (lora_embedding_B): ParameterDict()
+                    )
+                    (v_proj): Linear(
+                      in_features=1024, out_features=1024, bias=True
+                      (lora_dropout): ModuleDict(
+                        (default): Dropout(p=0.05, inplace=False)
+                      )
+                      (lora_A): ModuleDict(
+                        (default): Linear(in_features=1024, out_features=64, bias=False)
+                      )
+                      (lora_B): ModuleDict(
+                        (default): Linear(in_features=64, out_features=1024, bias=False)
+                      )
+                      (lora_embedding_A): ParameterDict()
+                      (lora_embedding_B): ParameterDict()
+                    )
+                    (q_proj): Linear(
+                      in_features=1024, out_features=1024, bias=True
+                      (lora_dropout): ModuleDict(
+                        (default): Dropout(p=0.05, inplace=False)
+                      )
+                      (lora_A): ModuleDict(
+                        (default): Linear(in_features=1024, out_features=64, bias=False)
+                      )
+                      (lora_B): ModuleDict(
+                        (default): Linear(in_features=64, out_features=1024, bias=False)
+                      )
+                      (lora_embedding_A): ParameterDict()
+                      (lora_embedding_B): ParameterDict()
+                    )
+                    (out_proj): Linear(
+                      in_features=1024, out_features=1024, bias=True
+                      (lora_dropout): ModuleDict(
+                        (default): Dropout(p=0.05, inplace=False)
+                      )
+                      (lora_A): ModuleDict(
+                        (default): Linear(in_features=1024, out_features=64, bias=False)
+                      )
+                      (lora_B): ModuleDict(
+                        (default): Linear(in_features=64, out_features=1024, bias=False)
+                      )
+                      (lora_embedding_A): ParameterDict()
+                      (lora_embedding_B): ParameterDict()
+                    )
+                  )
+                  (layer_norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+                  (mlp): CLIPMLP(
+                    (activation_fn): QuickGELUActivation()
+                    (fc1): Linear(
+                      in_features=1024, out_features=4096, bias=True
+                      (lora_dropout): ModuleDict(
+                        (default): Dropout(p=0.05, inplace=False)
+                      )
+                      (lora_A): ModuleDict(
+                        (default): Linear(in_features=1024, out_features=64, bias=False)
+                      )
+                      (lora_B): ModuleDict(
+                        (default): Linear(in_features=64, out_features=4096, bias=False)
+                      )
+                      (lora_embedding_A): ParameterDict()
+                      (lora_embedding_B): ParameterDict()
+                    )
+                    (fc2): Linear(
+                      in_features=4096, out_features=1024, bias=True
+                      (lora_dropout): ModuleDict(
+                        (default): Dropout(p=0.05, inplace=False)
+                      )
+                      (lora_A): ModuleDict(
+                        (default): Linear(in_features=4096, out_features=64, bias=False)
+                      )
+                      (lora_B): ModuleDict(
+                        (default): Linear(in_features=64, out_features=1024, bias=False)
+                      )
+                      (lora_embedding_A): ParameterDict()
+                      (lora_embedding_B): ParameterDict()
+                    )
+                  )
+                  (layer_norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+                )
+              )
+            )
+            (post_layernorm): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+          )
+        )
+        (mm_projector): Sequential(
+          (0): Linear(in_features=1024, out_features=2048, bias=True)
+          (1): GELU(approximate='none')
+          (2): Linear(in_features=2048, out_features=2048, bias=True)
+        )
+      )
+      (lm_head): Linear(in_features=2048, out_features=50304, bias=False)
+      (proj_to_action): Identity()
+      (embed_out): ConditionalUnet1D(
+        (global_1d_pool): AdaptiveAvgPool1d(output_size=1)
+        (norm_after_pool): LayerNorm((2048,), eps=1e-05, elementwise_affine=True)
+        (combine): Linear(in_features=2057, out_features=2048, bias=True)
+        (mid_modules): ModuleList(
+          (0-1): 2 x ConditionalResidualBlock1D(
+            (blocks): ModuleList(
+              (0-1): 2 x Conv1dBlock(
+                (block): Sequential(
+                  (0): Conv1d(1024, 1024, kernel_size=(5,), stride=(1,), padding=(2,))
+                  (1): GroupNorm(8, 1024, eps=1e-05, affine=True)
+                  (2): Mish()
+                )
+              )
+            )
+            (cond_encoder): Sequential(
+              (0): Mish()
+              (1): Linear(in_features=2304, out_features=2048, bias=True)
+              (2): Unflatten(dim=-1, unflattened_size=(-1, 1))
+            )
+            (residual_conv): Identity()
+          )
+        )
+        (diffusion_step_encoder): Sequential(
+          (0): SinusoidalPosEmb()
+          (1): Linear(in_features=256, out_features=1024, bias=True)
+          (2): Mish()
+          (3): Linear(in_features=1024, out_features=256, bias=True)
+        )
+        (up_modules): ModuleList(
+          (0): ModuleList(
+            (0): ConditionalResidualBlock1D(
+              (blocks): ModuleList(
+                (0): Conv1dBlock(
+                  (block): Sequential(
+                    (0): Conv1d(2048, 512, kernel_size=(5,), stride=(1,), padding=(2,))
+                    (1): GroupNorm(8, 512, eps=1e-05, affine=True)
+                    (2): Mish()
+                  )
+                )
+                (1): Conv1dBlock(
+                  (block): Sequential(
+                    (0): Conv1d(512, 512, kernel_size=(5,), stride=(1,), padding=(2,))
+                    (1): GroupNorm(8, 512, eps=1e-05, affine=True)
+                    (2): Mish()
+                  )
+                )
+              )
+              (cond_encoder): Sequential(
+                (0): Mish()
+                (1): Linear(in_features=2304, out_features=1024, bias=True)
+                (2): Unflatten(dim=-1, unflattened_size=(-1, 1))
+              )
+              (residual_conv): Conv1d(2048, 512, kernel_size=(1,), stride=(1,))
+            )
+            (1): ConditionalResidualBlock1D(
+              (blocks): ModuleList(
+                (0-1): 2 x Conv1dBlock(
+                  (block): Sequential(
+                    (0): Conv1d(512, 512, kernel_size=(5,), stride=(1,), padding=(2,))
+                    (1): GroupNorm(8, 512, eps=1e-05, affine=True)
+                    (2): Mish()
+                  )
+                )
+              )
+              (cond_encoder): Sequential(
+                (0): Mish()
+                (1): Linear(in_features=2304, out_features=1024, bias=True)
+                (2): Unflatten(dim=-1, unflattened_size=(-1, 1))
+              )
+              (residual_conv): Identity()
+            )
+            (2): Upsample1d(
+              (conv): ConvTranspose1d(512, 512, kernel_size=(4,), stride=(2,), padding=(1,))
+            )
+          )
+          (1): ModuleList(
+            (0): ConditionalResidualBlock1D(
+              (blocks): ModuleList(
+                (0): Conv1dBlock(
+                  (block): Sequential(
+                    (0): Conv1d(1024, 256, kernel_size=(5,), stride=(1,), padding=(2,))
+                    (1): GroupNorm(8, 256, eps=1e-05, affine=True)
+                    (2): Mish()
+                  )
+                )
+                (1): Conv1dBlock(
+                  (block): Sequential(
+                    (0): Conv1d(256, 256, kernel_size=(5,), stride=(1,), padding=(2,))
+                    (1): GroupNorm(8, 256, eps=1e-05, affine=True)
+                    (2): Mish()
+                  )
+                )
+              )
+              (cond_encoder): Sequential(
+                (0): Mish()
+                (1): Linear(in_features=2304, out_features=512, bias=True)
+                (2): Unflatten(dim=-1, unflattened_size=(-1, 1))
+              )
+              (residual_conv): Conv1d(1024, 256, kernel_size=(1,), stride=(1,))
+            )
+            (1): ConditionalResidualBlock1D(
+              (blocks): ModuleList(
+                (0-1): 2 x Conv1dBlock(
+                  (block): Sequential(
+                    (0): Conv1d(256, 256, kernel_size=(5,), stride=(1,), padding=(2,))
+                    (1): GroupNorm(8, 256, eps=1e-05, affine=True)
+                    (2): Mish()
+                  )
+                )
+              )
+              (cond_encoder): Sequential(
+                (0): Mish()
+                (1): Linear(in_features=2304, out_features=512, bias=True)
+                (2): Unflatten(dim=-1, unflattened_size=(-1, 1))
+              )
+              (residual_conv): Identity()
+            )
+            (2): Upsample1d(
+              (conv): ConvTranspose1d(256, 256, kernel_size=(4,), stride=(2,), padding=(1,))
+            )
+          )
+        )
+        (down_modules): ModuleList(
+          (0): ModuleList(
+            (0): ConditionalResidualBlock1D(
+              (blocks): ModuleList(
+                (0): Conv1dBlock(
+                  (block): Sequential(
+                    (0): Conv1d(7, 256, kernel_size=(5,), stride=(1,), padding=(2,))
+                    (1): GroupNorm(8, 256, eps=1e-05, affine=True)
+                    (2): Mish()
+                  )
+                )
+                (1): Conv1dBlock(
+                  (block): Sequential(
+                    (0): Conv1d(256, 256, kernel_size=(5,), stride=(1,), padding=(2,))
+                    (1): GroupNorm(8, 256, eps=1e-05, affine=True)
+                    (2): Mish()
+                  )
+                )
+              )
+              (cond_encoder): Sequential(
+                (0): Mish()
+                (1): Linear(in_features=2304, out_features=512, bias=True)
+                (2): Unflatten(dim=-1, unflattened_size=(-1, 1))
+              )
+              (residual_conv): Conv1d(7, 256, kernel_size=(1,), stride=(1,))
+            )
+            (1): ConditionalResidualBlock1D(
+              (blocks): ModuleList(
+                (0-1): 2 x Conv1dBlock(
+                  (block): Sequential(
+                    (0): Conv1d(256, 256, kernel_size=(5,), stride=(1,), padding=(2,))
+                    (1): GroupNorm(8, 256, eps=1e-05, affine=True)
+                    (2): Mish()
+                  )
+                )
+              )
+              (cond_encoder): Sequential(
+                (0): Mish()
+                (1): Linear(in_features=2304, out_features=512, bias=True)
+                (2): Unflatten(dim=-1, unflattened_size=(-1, 1))
+              )
+              (residual_conv): Identity()
+            )
+            (2): Downsample1d(
+              (conv): Conv1d(256, 256, kernel_size=(3,), stride=(2,), padding=(1,))
+            )
+          )
+          (1): ModuleList(
+            (0): ConditionalResidualBlock1D(
+              (blocks): ModuleList(
+                (0): Conv1dBlock(
+                  (block): Sequential(
+                    (0): Conv1d(256, 512, kernel_size=(5,), stride=(1,), padding=(2,))
+                    (1): GroupNorm(8, 512, eps=1e-05, affine=True)
+                    (2): Mish()
+                  )
+                )
+                (1): Conv1dBlock(
+                  (block): Sequential(
+                    (0): Conv1d(512, 512, kernel_size=(5,), stride=(1,), padding=(2,))
+                    (1): GroupNorm(8, 512, eps=1e-05, affine=True)
+                    (2): Mish()
+                  )
+                )
+              )
+              (cond_encoder): Sequential(
+                (0): Mish()
+                (1): Linear(in_features=2304, out_features=1024, bias=True)
+                (2): Unflatten(dim=-1, unflattened_size=(-1, 1))
+              )
+              (residual_conv): Conv1d(256, 512, kernel_size=(1,), stride=(1,))
+            )
+            (1): ConditionalResidualBlock1D(
+              (blocks): ModuleList(
+                (0-1): 2 x Conv1dBlock(
+                  (block): Sequential(
+                    (0): Conv1d(512, 512, kernel_size=(5,), stride=(1,), padding=(2,))
+                    (1): GroupNorm(8, 512, eps=1e-05, affine=True)
+                    (2): Mish()
+                  )
+                )
+              )
+              (cond_encoder): Sequential(
+                (0): Mish()
+                (1): Linear(in_features=2304, out_features=1024, bias=True)
+                (2): Unflatten(dim=-1, unflattened_size=(-1, 1))
+              )
+              (residual_conv): Identity()
+            )
+            (2): Downsample1d(
+              (conv): Conv1d(512, 512, kernel_size=(3,), stride=(2,), padding=(1,))
+            )
+          )
+          (2): ModuleList(
+            (0): ConditionalResidualBlock1D(
+              (blocks): ModuleList(
+                (0): Conv1dBlock(
+                  (block): Sequential(
+                    (0): Conv1d(512, 1024, kernel_size=(5,), stride=(1,), padding=(2,))
+                    (1): GroupNorm(8, 1024, eps=1e-05, affine=True)
+                    (2): Mish()
+                  )
+                )
+                (1): Conv1dBlock(
+                  (block): Sequential(
+                    (0): Conv1d(1024, 1024, kernel_size=(5,), stride=(1,), padding=(2,))
+                    (1): GroupNorm(8, 1024, eps=1e-05, affine=True)
+                    (2): Mish()
+                  )
+                )
+              )
+              (cond_encoder): Sequential(
+                (0): Mish()
+                (1): Linear(in_features=2304, out_features=2048, bias=True)
+                (2): Unflatten(dim=-1, unflattened_size=(-1, 1))
+              )
+              (residual_conv): Conv1d(512, 1024, kernel_size=(1,), stride=(1,))
+            )
+            (1): ConditionalResidualBlock1D(
+              (blocks): ModuleList(
+                (0-1): 2 x Conv1dBlock(
+                  (block): Sequential(
+                    (0): Conv1d(1024, 1024, kernel_size=(5,), stride=(1,), padding=(2,))
+                    (1): GroupNorm(8, 1024, eps=1e-05, affine=True)
+                    (2): Mish()
+                  )
+                )
+              )
+              (cond_encoder): Sequential(
+                (0): Mish()
+                (1): Linear(in_features=2304, out_features=2048, bias=True)
+                (2): Unflatten(dim=-1, unflattened_size=(-1, 1))
+              )
+              (residual_conv): Identity()
+            )
+            (2): Identity()
+          )
+        )
+        (final_conv): Sequential(
+          (0): Conv1dBlock(
+            (block): Sequential(
+              (0): Conv1d(256, 256, kernel_size=(5,), stride=(1,), padding=(2,))
+              (1): GroupNorm(8, 256, eps=1e-05, affine=True)
+              (2): Mish()
+            )
+          )
+          (1): Conv1d(256, 7, kernel_size=(1,), stride=(1,))
+        )
+      )
+    )
+  )
+)
+default_conversation :
+Conversation(system="A chat between a curious user and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the user's questions.", roles=('USER', 'ASSISTANT'), messages=(), offset=0, sep_style=<SeparatorStyle.TWO: 2>, sep=' ', sep2='<|endoftext|>', version='v0', skip_next=False)
+base_model.model.gpt_neox.layers.0.attention.query_key_value.lora_A.default.weight True
+base_model.model.gpt_neox.layers.0.attention.query_key_value.lora_B.default.weight True
+base_model.model.gpt_neox.layers.0.attention.dense.lora_A.default.weight True
+base_model.model.gpt_neox.layers.0.attention.dense.lora_B.default.weight True
+base_model.model.gpt_neox.layers.0.mlp.dense_h_to_4h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.0.mlp.dense_h_to_4h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.0.mlp.dense_4h_to_h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.0.mlp.dense_4h_to_h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.1.attention.query_key_value.lora_A.default.weight True
+base_model.model.gpt_neox.layers.1.attention.query_key_value.lora_B.default.weight True
+base_model.model.gpt_neox.layers.1.attention.dense.lora_A.default.weight True
+base_model.model.gpt_neox.layers.1.attention.dense.lora_B.default.weight True
+base_model.model.gpt_neox.layers.1.mlp.dense_h_to_4h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.1.mlp.dense_h_to_4h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.1.mlp.dense_4h_to_h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.1.mlp.dense_4h_to_h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.2.attention.query_key_value.lora_A.default.weight True
+base_model.model.gpt_neox.layers.2.attention.query_key_value.lora_B.default.weight True
+base_model.model.gpt_neox.layers.2.attention.dense.lora_A.default.weight True
+base_model.model.gpt_neox.layers.2.attention.dense.lora_B.default.weight True
+base_model.model.gpt_neox.layers.2.mlp.dense_h_to_4h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.2.mlp.dense_h_to_4h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.2.mlp.dense_4h_to_h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.2.mlp.dense_4h_to_h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.3.attention.query_key_value.lora_A.default.weight True
+base_model.model.gpt_neox.layers.3.attention.query_key_value.lora_B.default.weight True
+base_model.model.gpt_neox.layers.3.attention.dense.lora_A.default.weight True
+base_model.model.gpt_neox.layers.3.attention.dense.lora_B.default.weight True
+base_model.model.gpt_neox.layers.3.mlp.dense_h_to_4h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.3.mlp.dense_h_to_4h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.3.mlp.dense_4h_to_h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.3.mlp.dense_4h_to_h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.4.attention.query_key_value.lora_A.default.weight True
+base_model.model.gpt_neox.layers.4.attention.query_key_value.lora_B.default.weight True
+base_model.model.gpt_neox.layers.4.attention.dense.lora_A.default.weight True
+base_model.model.gpt_neox.layers.4.attention.dense.lora_B.default.weight True
+base_model.model.gpt_neox.layers.4.mlp.dense_h_to_4h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.4.mlp.dense_h_to_4h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.4.mlp.dense_4h_to_h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.4.mlp.dense_4h_to_h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.5.attention.query_key_value.lora_A.default.weight True
+base_model.model.gpt_neox.layers.5.attention.query_key_value.lora_B.default.weight True
+base_model.model.gpt_neox.layers.5.attention.dense.lora_A.default.weight True
+base_model.model.gpt_neox.layers.5.attention.dense.lora_B.default.weight True
+base_model.model.gpt_neox.layers.5.mlp.dense_h_to_4h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.5.mlp.dense_h_to_4h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.5.mlp.dense_4h_to_h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.5.mlp.dense_4h_to_h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.6.attention.query_key_value.lora_A.default.weight True
+base_model.model.gpt_neox.layers.6.attention.query_key_value.lora_B.default.weight True
+base_model.model.gpt_neox.layers.6.attention.dense.lora_A.default.weight True
+base_model.model.gpt_neox.layers.6.attention.dense.lora_B.default.weight True
+base_model.model.gpt_neox.layers.6.mlp.dense_h_to_4h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.6.mlp.dense_h_to_4h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.6.mlp.dense_4h_to_h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.6.mlp.dense_4h_to_h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.7.attention.query_key_value.lora_A.default.weight True
+base_model.model.gpt_neox.layers.7.attention.query_key_value.lora_B.default.weight True
+base_model.model.gpt_neox.layers.7.attention.dense.lora_A.default.weight True
+base_model.model.gpt_neox.layers.7.attention.dense.lora_B.default.weight True
+base_model.model.gpt_neox.layers.7.mlp.dense_h_to_4h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.7.mlp.dense_h_to_4h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.7.mlp.dense_4h_to_h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.7.mlp.dense_4h_to_h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.8.attention.query_key_value.lora_A.default.weight True
+base_model.model.gpt_neox.layers.8.attention.query_key_value.lora_B.default.weight True
+base_model.model.gpt_neox.layers.8.attention.dense.lora_A.default.weight True
+base_model.model.gpt_neox.layers.8.attention.dense.lora_B.default.weight True
+base_model.model.gpt_neox.layers.8.mlp.dense_h_to_4h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.8.mlp.dense_h_to_4h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.8.mlp.dense_4h_to_h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.8.mlp.dense_4h_to_h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.9.attention.query_key_value.lora_A.default.weight True
+base_model.model.gpt_neox.layers.9.attention.query_key_value.lora_B.default.weight True
+base_model.model.gpt_neox.layers.9.attention.dense.lora_A.default.weight True
+base_model.model.gpt_neox.layers.9.attention.dense.lora_B.default.weight True
+base_model.model.gpt_neox.layers.9.mlp.dense_h_to_4h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.9.mlp.dense_h_to_4h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.9.mlp.dense_4h_to_h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.9.mlp.dense_4h_to_h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.10.attention.query_key_value.lora_A.default.weight True
+base_model.model.gpt_neox.layers.10.attention.query_key_value.lora_B.default.weight True
+base_model.model.gpt_neox.layers.10.attention.dense.lora_A.default.weight True
+base_model.model.gpt_neox.layers.10.attention.dense.lora_B.default.weight True
+base_model.model.gpt_neox.layers.10.mlp.dense_h_to_4h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.10.mlp.dense_h_to_4h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.10.mlp.dense_4h_to_h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.10.mlp.dense_4h_to_h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.11.attention.query_key_value.lora_A.default.weight True
+base_model.model.gpt_neox.layers.11.attention.query_key_value.lora_B.default.weight True
+base_model.model.gpt_neox.layers.11.attention.dense.lora_A.default.weight True
+base_model.model.gpt_neox.layers.11.attention.dense.lora_B.default.weight True
+base_model.model.gpt_neox.layers.11.mlp.dense_h_to_4h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.11.mlp.dense_h_to_4h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.11.mlp.dense_4h_to_h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.11.mlp.dense_4h_to_h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.12.attention.query_key_value.lora_A.default.weight True
+base_model.model.gpt_neox.layers.12.attention.query_key_value.lora_B.default.weight True
+base_model.model.gpt_neox.layers.12.attention.dense.lora_A.default.weight True
+base_model.model.gpt_neox.layers.12.attention.dense.lora_B.default.weight True
+base_model.model.gpt_neox.layers.12.mlp.dense_h_to_4h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.12.mlp.dense_h_to_4h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.12.mlp.dense_4h_to_h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.12.mlp.dense_4h_to_h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.13.attention.query_key_value.lora_A.default.weight True
+base_model.model.gpt_neox.layers.13.attention.query_key_value.lora_B.default.weight True
+base_model.model.gpt_neox.layers.13.attention.dense.lora_A.default.weight True
+base_model.model.gpt_neox.layers.13.attention.dense.lora_B.default.weight True
+base_model.model.gpt_neox.layers.13.mlp.dense_h_to_4h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.13.mlp.dense_h_to_4h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.13.mlp.dense_4h_to_h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.13.mlp.dense_4h_to_h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.14.attention.query_key_value.lora_A.default.weight True
+base_model.model.gpt_neox.layers.14.attention.query_key_value.lora_B.default.weight True
+base_model.model.gpt_neox.layers.14.attention.dense.lora_A.default.weight True
+base_model.model.gpt_neox.layers.14.attention.dense.lora_B.default.weight True
+base_model.model.gpt_neox.layers.14.mlp.dense_h_to_4h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.14.mlp.dense_h_to_4h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.14.mlp.dense_4h_to_h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.14.mlp.dense_4h_to_h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.15.attention.query_key_value.lora_A.default.weight True
+base_model.model.gpt_neox.layers.15.attention.query_key_value.lora_B.default.weight True
+base_model.model.gpt_neox.layers.15.attention.dense.lora_A.default.weight True
+base_model.model.gpt_neox.layers.15.attention.dense.lora_B.default.weight True
+base_model.model.gpt_neox.layers.15.mlp.dense_h_to_4h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.15.mlp.dense_h_to_4h.lora_B.default.weight True
+base_model.model.gpt_neox.layers.15.mlp.dense_4h_to_h.lora_A.default.weight True
+base_model.model.gpt_neox.layers.15.mlp.dense_4h_to_h.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.0.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.0.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.0.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.0.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.0.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.0.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.0.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.0.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.0.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.0.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.0.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.0.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.1.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.1.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.1.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.1.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.1.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.1.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.1.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.1.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.1.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.1.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.1.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.1.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.2.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.2.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.2.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.2.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.2.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.2.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.2.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.2.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.2.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.2.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.2.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.2.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.3.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.3.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.3.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.3.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.3.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.3.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.3.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.3.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.3.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.3.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.3.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.3.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.4.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.4.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.4.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.4.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.4.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.4.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.4.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.4.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.4.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.4.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.4.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.4.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.5.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.5.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.5.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.5.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.5.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.5.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.5.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.5.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.5.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.5.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.5.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.5.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.6.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.6.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.6.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.6.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.6.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.6.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.6.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.6.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.6.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.6.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.6.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.6.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.7.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.7.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.7.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.7.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.7.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.7.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.7.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.7.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.7.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.7.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.7.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.7.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.8.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.8.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.8.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.8.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.8.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.8.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.8.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.8.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.8.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.8.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.8.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.8.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.9.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.9.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.9.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.9.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.9.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.9.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.9.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.9.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.9.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.9.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.9.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.9.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.10.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.10.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.10.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.10.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.10.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.10.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.10.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.10.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.10.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.10.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.10.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.10.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.11.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.11.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.11.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.11.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.11.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.11.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.11.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.11.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.11.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.11.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.11.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.11.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.12.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.12.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.12.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.12.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.12.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.12.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.12.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.12.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.12.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.12.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.12.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.12.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.13.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.13.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.13.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.13.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.13.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.13.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.13.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.13.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.13.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.13.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.13.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.13.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.14.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.14.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.14.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.14.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.14.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.14.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.14.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.14.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.14.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.14.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.14.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.14.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.15.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.15.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.15.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.15.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.15.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.15.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.15.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.15.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.15.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.15.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.15.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.15.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.16.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.16.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.16.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.16.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.16.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.16.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.16.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.16.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.16.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.16.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.16.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.16.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.17.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.17.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.17.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.17.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.17.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.17.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.17.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.17.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.17.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.17.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.17.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.17.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.18.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.18.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.18.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.18.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.18.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.18.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.18.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.18.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.18.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.18.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.18.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.18.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.19.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.19.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.19.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.19.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.19.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.19.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.19.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.19.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.19.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.19.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.19.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.19.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.20.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.20.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.20.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.20.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.20.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.20.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.20.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.20.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.20.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.20.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.20.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.20.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.21.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.21.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.21.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.21.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.21.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.21.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.21.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.21.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.21.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.21.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.21.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.21.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.22.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.22.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.22.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.22.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.22.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.22.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.22.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.22.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.22.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.22.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.22.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.22.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.23.self_attn.k_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.23.self_attn.k_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.23.self_attn.v_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.23.self_attn.v_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.23.self_attn.q_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.23.self_attn.q_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.23.self_attn.out_proj.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.23.self_attn.out_proj.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.23.mlp.fc1.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.23.mlp.fc1.lora_B.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.23.mlp.fc2.lora_A.default.weight True
+base_model.model.gpt_neox.vision_tower.vision_model.encoder.layers.23.mlp.fc2.lora_B.default.weight True
+base_model.model.gpt_neox.mm_projector.0.weight True
+base_model.model.gpt_neox.mm_projector.0.bias True
+base_model.model.gpt_neox.mm_projector.2.weight True
+base_model.model.gpt_neox.mm_projector.2.bias True
+base_model.model.embed_out.norm_after_pool.weight True
+base_model.model.embed_out.norm_after_pool.bias True
+base_model.model.embed_out.combine.weight True
+base_model.model.embed_out.combine.bias True
+base_model.model.embed_out.mid_modules.0.blocks.0.block.0.weight True
+base_model.model.embed_out.mid_modules.0.blocks.0.block.0.bias True
+base_model.model.embed_out.mid_modules.0.blocks.0.block.1.weight True
+base_model.model.embed_out.mid_modules.0.blocks.0.block.1.bias True
+base_model.model.embed_out.mid_modules.0.blocks.1.block.0.weight True
+base_model.model.embed_out.mid_modules.0.blocks.1.block.0.bias True
+base_model.model.embed_out.mid_modules.0.blocks.1.block.1.weight True
+base_model.model.embed_out.mid_modules.0.blocks.1.block.1.bias True
+base_model.model.embed_out.mid_modules.0.cond_encoder.1.weight True
+base_model.model.embed_out.mid_modules.0.cond_encoder.1.bias True
+base_model.model.embed_out.mid_modules.1.blocks.0.block.0.weight True
+base_model.model.embed_out.mid_modules.1.blocks.0.block.0.bias True
+base_model.model.embed_out.mid_modules.1.blocks.0.block.1.weight True
+base_model.model.embed_out.mid_modules.1.blocks.0.block.1.bias True
+base_model.model.embed_out.mid_modules.1.blocks.1.block.0.weight True
+base_model.model.embed_out.mid_modules.1.blocks.1.block.0.bias True
+base_model.model.embed_out.mid_modules.1.blocks.1.block.1.weight True
+base_model.model.embed_out.mid_modules.1.blocks.1.block.1.bias True
+base_model.model.embed_out.mid_modules.1.cond_encoder.1.weight True
+base_model.model.embed_out.mid_modules.1.cond_encoder.1.bias True
+base_model.model.embed_out.diffusion_step_encoder.1.weight True
+base_model.model.embed_out.diffusion_step_encoder.1.bias True
+base_model.model.embed_out.diffusion_step_encoder.3.weight True
+base_model.model.embed_out.diffusion_step_encoder.3.bias True
+base_model.model.embed_out.up_modules.0.0.blocks.0.block.0.weight True
+base_model.model.embed_out.up_modules.0.0.blocks.0.block.0.bias True
+base_model.model.embed_out.up_modules.0.0.blocks.0.block.1.weight True
+base_model.model.embed_out.up_modules.0.0.blocks.0.block.1.bias True
+base_model.model.embed_out.up_modules.0.0.blocks.1.block.0.weight True
+base_model.model.embed_out.up_modules.0.0.blocks.1.block.0.bias True
+base_model.model.embed_out.up_modules.0.0.blocks.1.block.1.weight True
+base_model.model.embed_out.up_modules.0.0.blocks.1.block.1.bias True
+base_model.model.embed_out.up_modules.0.0.cond_encoder.1.weight True
+base_model.model.embed_out.up_modules.0.0.cond_encoder.1.bias True
+base_model.model.embed_out.up_modules.0.0.residual_conv.weight True
+base_model.model.embed_out.up_modules.0.0.residual_conv.bias True
+base_model.model.embed_out.up_modules.0.1.blocks.0.block.0.weight True
+base_model.model.embed_out.up_modules.0.1.blocks.0.block.0.bias True
+base_model.model.embed_out.up_modules.0.1.blocks.0.block.1.weight True
+base_model.model.embed_out.up_modules.0.1.blocks.0.block.1.bias True
+base_model.model.embed_out.up_modules.0.1.blocks.1.block.0.weight True
+base_model.model.embed_out.up_modules.0.1.blocks.1.block.0.bias True
+base_model.model.embed_out.up_modules.0.1.blocks.1.block.1.weight True
+base_model.model.embed_out.up_modules.0.1.blocks.1.block.1.bias True
+base_model.model.embed_out.up_modules.0.1.cond_encoder.1.weight True
+base_model.model.embed_out.up_modules.0.1.cond_encoder.1.bias True
+base_model.model.embed_out.up_modules.0.2.conv.weight True
+base_model.model.embed_out.up_modules.0.2.conv.bias True
+base_model.model.embed_out.up_modules.1.0.blocks.0.block.0.weight True
+base_model.model.embed_out.up_modules.1.0.blocks.0.block.0.bias True
+base_model.model.embed_out.up_modules.1.0.blocks.0.block.1.weight True
+base_model.model.embed_out.up_modules.1.0.blocks.0.block.1.bias True
+base_model.model.embed_out.up_modules.1.0.blocks.1.block.0.weight True
+base_model.model.embed_out.up_modules.1.0.blocks.1.block.0.bias True
+base_model.model.embed_out.up_modules.1.0.blocks.1.block.1.weight True
+base_model.model.embed_out.up_modules.1.0.blocks.1.block.1.bias True
+base_model.model.embed_out.up_modules.1.0.cond_encoder.1.weight True
+base_model.model.embed_out.up_modules.1.0.cond_encoder.1.bias True
+base_model.model.embed_out.up_modules.1.0.residual_conv.weight True
+base_model.model.embed_out.up_modules.1.0.residual_conv.bias True
+base_model.model.embed_out.up_modules.1.1.blocks.0.block.0.weight True
+base_model.model.embed_out.up_modules.1.1.blocks.0.block.0.bias True
+base_model.model.embed_out.up_modules.1.1.blocks.0.block.1.weight True
+base_model.model.embed_out.up_modules.1.1.blocks.0.block.1.bias True
+base_model.model.embed_out.up_modules.1.1.blocks.1.block.0.weight True
+base_model.model.embed_out.up_modules.1.1.blocks.1.block.0.bias True
+base_model.model.embed_out.up_modules.1.1.blocks.1.block.1.weight True
+base_model.model.embed_out.up_modules.1.1.blocks.1.block.1.bias True
+base_model.model.embed_out.up_modules.1.1.cond_encoder.1.weight True
+base_model.model.embed_out.up_modules.1.1.cond_encoder.1.bias True
+base_model.model.embed_out.up_modules.1.2.conv.weight True
+base_model.model.embed_out.up_modules.1.2.conv.bias True
+base_model.model.embed_out.down_modules.0.0.blocks.0.block.0.weight True
+base_model.model.embed_out.down_modules.0.0.blocks.0.block.0.bias True
+base_model.model.embed_out.down_modules.0.0.blocks.0.block.1.weight True
+base_model.model.embed_out.down_modules.0.0.blocks.0.block.1.bias True
+base_model.model.embed_out.down_modules.0.0.blocks.1.block.0.weight True
+base_model.model.embed_out.down_modules.0.0.blocks.1.block.0.bias True
+base_model.model.embed_out.down_modules.0.0.blocks.1.block.1.weight True
+base_model.model.embed_out.down_modules.0.0.blocks.1.block.1.bias True
+base_model.model.embed_out.down_modules.0.0.cond_encoder.1.weight True
+base_model.model.embed_out.down_modules.0.0.cond_encoder.1.bias True
+base_model.model.embed_out.down_modules.0.0.residual_conv.weight True
+base_model.model.embed_out.down_modules.0.0.residual_conv.bias True
+base_model.model.embed_out.down_modules.0.1.blocks.0.block.0.weight True
+base_model.model.embed_out.down_modules.0.1.blocks.0.block.0.bias True
+base_model.model.embed_out.down_modules.0.1.blocks.0.block.1.weight True
+base_model.model.embed_out.down_modules.0.1.blocks.0.block.1.bias True
+base_model.model.embed_out.down_modules.0.1.blocks.1.block.0.weight True
+base_model.model.embed_out.down_modules.0.1.blocks.1.block.0.bias True
+base_model.model.embed_out.down_modules.0.1.blocks.1.block.1.weight True
+base_model.model.embed_out.down_modules.0.1.blocks.1.block.1.bias True
+base_model.model.embed_out.down_modules.0.1.cond_encoder.1.weight True
+base_model.model.embed_out.down_modules.0.1.cond_encoder.1.bias True
+base_model.model.embed_out.down_modules.0.2.conv.weight True
+base_model.model.embed_out.down_modules.0.2.conv.bias True
+base_model.model.embed_out.down_modules.1.0.blocks.0.block.0.weight True
+base_model.model.embed_out.down_modules.1.0.blocks.0.block.0.bias True
+base_model.model.embed_out.down_modules.1.0.blocks.0.block.1.weight True
+base_model.model.embed_out.down_modules.1.0.blocks.0.block.1.bias True
+base_model.model.embed_out.down_modules.1.0.blocks.1.block.0.weight True
+base_model.model.embed_out.down_modules.1.0.blocks.1.block.0.bias True
+base_model.model.embed_out.down_modules.1.0.blocks.1.block.1.weight True
+base_model.model.embed_out.down_modules.1.0.blocks.1.block.1.bias True
+base_model.model.embed_out.down_modules.1.0.cond_encoder.1.weight True
+base_model.model.embed_out.down_modules.1.0.cond_encoder.1.bias True
+base_model.model.embed_out.down_modules.1.0.residual_conv.weight True
+base_model.model.embed_out.down_modules.1.0.residual_conv.bias True
+base_model.model.embed_out.down_modules.1.1.blocks.0.block.0.weight True
+base_model.model.embed_out.down_modules.1.1.blocks.0.block.0.bias True
+base_model.model.embed_out.down_modules.1.1.blocks.0.block.1.weight True
+base_model.model.embed_out.down_modules.1.1.blocks.0.block.1.bias True
+base_model.model.embed_out.down_modules.1.1.blocks.1.block.0.weight True
+base_model.model.embed_out.down_modules.1.1.blocks.1.block.0.bias True
+base_model.model.embed_out.down_modules.1.1.blocks.1.block.1.weight True
+base_model.model.embed_out.down_modules.1.1.blocks.1.block.1.bias True
+base_model.model.embed_out.down_modules.1.1.cond_encoder.1.weight True
+base_model.model.embed_out.down_modules.1.1.cond_encoder.1.bias True
+base_model.model.embed_out.down_modules.1.2.conv.weight True
+base_model.model.embed_out.down_modules.1.2.conv.bias True
+base_model.model.embed_out.down_modules.2.0.blocks.0.block.0.weight True
+base_model.model.embed_out.down_modules.2.0.blocks.0.block.0.bias True
+base_model.model.embed_out.down_modules.2.0.blocks.0.block.1.weight True
+base_model.model.embed_out.down_modules.2.0.blocks.0.block.1.bias True
+base_model.model.embed_out.down_modules.2.0.blocks.1.block.0.weight True
+base_model.model.embed_out.down_modules.2.0.blocks.1.block.0.bias True
+base_model.model.embed_out.down_modules.2.0.blocks.1.block.1.weight True
+base_model.model.embed_out.down_modules.2.0.blocks.1.block.1.bias True
+base_model.model.embed_out.down_modules.2.0.cond_encoder.1.weight True
+base_model.model.embed_out.down_modules.2.0.cond_encoder.1.bias True
+base_model.model.embed_out.down_modules.2.0.residual_conv.weight True
+base_model.model.embed_out.down_modules.2.0.residual_conv.bias True
+base_model.model.embed_out.down_modules.2.1.blocks.0.block.0.weight True
+base_model.model.embed_out.down_modules.2.1.blocks.0.block.0.bias True
+base_model.model.embed_out.down_modules.2.1.blocks.0.block.1.weight True
+base_model.model.embed_out.down_modules.2.1.blocks.0.block.1.bias True
+base_model.model.embed_out.down_modules.2.1.blocks.1.block.0.weight True
+base_model.model.embed_out.down_modules.2.1.blocks.1.block.0.bias True
+base_model.model.embed_out.down_modules.2.1.blocks.1.block.1.weight True
+base_model.model.embed_out.down_modules.2.1.blocks.1.block.1.bias True
+base_model.model.embed_out.down_modules.2.1.cond_encoder.1.weight True
+base_model.model.embed_out.down_modules.2.1.cond_encoder.1.bias True
+base_model.model.embed_out.final_conv.0.block.0.weight True
+base_model.model.embed_out.final_conv.0.block.0.bias True
+base_model.model.embed_out.final_conv.0.block.1.weight True
+base_model.model.embed_out.final_conv.0.block.1.bias True
+base_model.model.embed_out.final_conv.1.weight True
+base_model.model.embed_out.final_conv.1.bias True
+Found 4500 hdf5 files
+
+Data from: ['/scratch/pioneer/users/sgl57/libero_dataset/libero_90_stubs']
+- Total episodes (filtered): 4500
+- Train: 4275 (95.0%)
+- Val:   225 (5.0%)
+
+Found 4500 hdf5 files
+Norm stats from: ['/scratch/pioneer/users/sgl57/libero_dataset/libero_90_stubs']
+train_episode_len_l: 4275
+Traceback (most recent call last):
+  File "/scratch/pioneer/jobs/job.2884883.pioneer/2884883/./TinyVLA/train_tinyvla_libero.py", line 317, in <module>
+    main(config=config, llava_pythia_config=llava_pythia_config)
+  File "/scratch/pioneer/jobs/job.2884883.pioneer/2884883/./TinyVLA/train_tinyvla_libero.py", line 276, in main
+    train_dataset, val_dataset, stats, sampler_params = load_data(dataset_dir, name_filter, camera_names, config['training_args'].per_device_train_batch_size,
+  File "/scratch/pioneer/jobs/job.2884883.pioneer/2884883/TinyVLA/data_utils/libero_datasets.py", line 495, in load_data
+    train_dataset = EpisodicDataset(dataset_path_list, camera_names, norm_stats, train_episode_ids, train_episode_len, chunk_size, policy_class, llava_pythia_process=llava_pythia_process, imsize=config['training_args'].pretrain_image_size)
+  File "/scratch/pioneer/jobs/job.2884883.pioneer/2884883/TinyVLA/data_utils/libero_datasets.py", line 67, in __init__
+    a = self.__getitem__(0) # initialize self.is_sim and self.transformations
+  File "/scratch/pioneer/jobs/job.2884883.pioneer/2884883/TinyVLA/data_utils/libero_datasets.py", line 106, in __getitem__
+    raw_lang = root.attrs['language_instruction'].decode('utf-8')
+AttributeError: 'str' object has no attribute 'decode'. Did you mean: 'encode'?
